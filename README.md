@@ -8,19 +8,19 @@
 
 <br>
 
-<a href="mailto:mouhamedyassin6@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-8BC7CA?style=for-the-badge&logo=gmail&logoColor=0B1120"/>
+<a href="https://github.com/Yassin1920">
+<img src="https://img.shields.io/badge/GitHub-Yassin1920-181717?style=for-the-badge&logo=github" />
 </a>
 <a href="https://www.linkedin.com/in/abed-mouhamed-yassin-81ab54212/">
-<img src="https://img.shields.io/badge/LINKEDIN-8BC7CA?style=for-the-badge&logo=linkedin&logoColor=0B1120"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
-<a href="https://github.com/Yassin1920">
-<img src="https://img.shields.io/badge/GITHUB-8BC7CA?style=for-the-badge&logo=github&logoColor=0B1120"/>
+<a href="mailto:mouhamedyassin6@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=Yassin1920&label=PROFILE%20VIEWS&color=8BC7CA&style=flat-square"/>
+<img src="https://img.shields.io/github/repos/Yassin1920?style=for-the-badge&label=PUBLIC%20REPOSITORIES&color=8BC7CA&labelColor=0B1120" alt="Public repositories"/>
 
 </div>
 
@@ -46,12 +46,6 @@ I build **modern, reliable and scalable web applications**, combining clean back
 
 My experience includes developing professional websites, management systems and full-stack applications, transforming real-world requirements into practical software solutions.
 
-My approach is simple:
-
-> **Understand the problem → Design the system → Build the solution → Improve continuously.**
-
-<br>
-
 **📍 Tunisia 🇹🇳**
 
 **💻 Full Stack Development**
@@ -62,8 +56,9 @@ My approach is simple:
 
 **🚀 Continuous Learning**
 
-</td>
+> **Understand the problem → Design the system → Build the solution → Improve continuously.**
 
+</td>
 <td width="45%" valign="top">
 
 ```python
@@ -112,17 +107,13 @@ class Developer:
 
 </div>
 
-<br>
-
 <table align="center">
 <tr>
 <td align="center" width="25%" valign="top">
 
 ### 🎨 FRONTEND
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,ts" />
-
-<br><br>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,ts"/>
 
 `HTML5` · `CSS3`
 
@@ -131,14 +122,11 @@ class Developer:
 `TypeScript` · `Bootstrap`
 
 </td>
-
 <td align="center" width="25%" valign="top">
 
 ### ⚙️ BACKEND
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,symfony" />
-
-<br><br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,symfony"/>
 
 `Node.js` · `Express.js`
 
@@ -147,14 +135,11 @@ class Developer:
 `Symfony` · `REST APIs`
 
 </td>
-
 <td align="center" width="25%" valign="top">
 
 ### 🗄️ DATABASE
 
-<img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,oracle" />
-
-<br><br>
+<img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,oracle"/>
 
 `MySQL` · `PostgreSQL`
 
@@ -163,14 +148,11 @@ class Developer:
 `SQL` · `Database Design`
 
 </td>
-
 <td align="center" width="25%" valign="top">
 
 ### 🛠️ TOOLS
 
-<img src="https://skillicons.dev/icons?i=git,docker,vscode,postman" />
-
-<br><br>
+<img src="https://skillicons.dev/icons?i=git,docker,vscode,postman"/>
 
 `Git` · `Docker`
 
@@ -181,8 +163,6 @@ class Developer:
 </td>
 </tr>
 </table>
-
-<br>
 
 ---
 
@@ -206,7 +186,7 @@ From professional websites to full-stack management platforms, here are some of 
 
 **Bilingual Law Firm Website**
 
-A professional website developed for a French lawyer, featuring a public interface and an administration dashboard.
+A professional website developed for a French lawyer, featuring a public interface and an administration system.
 
 **Key Features**
 
@@ -214,7 +194,7 @@ A professional website developed for a French lawyer, featuring a public interfa
 - ⚖️ Legal services presentation
 - 📰 Articles and content management
 - 🔐 Administration dashboard
-- 📅 Appointment request via WhatsApp
+- 📅 Appointment requests via WhatsApp
 - 📱 Responsive design
 - 🔎 SEO optimization
 
@@ -231,12 +211,8 @@ A professional website developed for a French lawyer, featuring a public interfa
 <a href="https://maitreaizabouzi.up.railway.app/">
 <img src="https://img.shields.io/badge/LIVE%20WEBSITE-8BC7CA?style=for-the-badge&logo=googlechrome&logoColor=0B1120"/>
 </a>
-<a href="https://maitreaizabouzi.up.railway.app/admin/login">
-<img src="https://img.shields.io/badge/ADMIN%20PANEL-164E63?style=for-the-badge&logo=windowsterminal&logoColor=white"/>
-</a>
 
 </td>
-
 <td width="50%" valign="top">
 
 <h3>🩺 Dr Allala Boubakri</h3>
@@ -277,92 +253,97 @@ A modern multilingual website developed for a gynecology and obstetrics practice
 <tr>
 <td width="50%" valign="top">
 
+<h3>🦷 Dental Web Projects</h3>
+
+**Dental Websites & Management System**
+
+Web solutions for dental practices, including professional presentation websites and an appointment management application.
+
+**Highlights**
+
+- Responsive dental websites
+- Appointment management
+- Patient management
+- Availability management
+- Administrative dashboard
+
+**Technology Stack**
+
+`React` `Node.js` `Express.js`
+
+`MySQL` `REST APIs`
+
+<br>
+
+<a href="https://github.com/Yassin1920/template4_dentiste">
+<img src="https://img.shields.io/badge/SOURCE%20CODE-8BC7CA?style=for-the-badge&logo=github&logoColor=0B1120"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
 <h3>🍔 Tasty Bites</h3>
 
 **Self-Service Restaurant Kiosk**
 
-Interactive restaurant ordering system designed for touchscreen kiosks.
+An interactive ordering application designed for touchscreen kiosks.
 
 **Highlights**
 
 - 🍕 Dynamic menu
 - 🧩 Product customization
-- 🛒 Smart cart
+- 🛒 Shopping cart
+- 🔄 REST API integration
 - 📱 Touch-friendly interface
 - ✨ Animated UI
-- 🔄 API integration
 
-**Stack**
+**Technology Stack**
 
-`React` `JavaScript` `REST API`
+`React` `JavaScript` `REST APIs`
 
 `LocalStorage` `Styled Components`
 
 `Framer Motion`
 
 </td>
+</tr>
+</table>
 
+### 🏢 BUSINESS MANAGEMENT SYSTEMS
+
+<table>
+<tr>
 <td width="50%" valign="top">
 
 <h3>💊 Pharmacy Management</h3>
 
-**Pharmacy Management Platform**
+**Full Stack Pharmacy Platform**
 
-Full-stack solution designed around pharmacy sales, products, prescriptions and stock management.
+An application designed to support pharmacy operations and management.
 
 **Highlights**
 
-- 💰 Point of Sale
-- 🔎 Product search
+- 💊 Product management
 - 📦 Stock management
-- 💊 Prescription sales
-- 📊 Dashboard
-- 🔐 Access control
+- 💰 Point of Sale
+- 📋 Prescription sales
+- 📊 Dashboard and reporting
+- 🔐 Authentication and access control
 
-**Stack**
+**Technology Stack**
 
 `React` `Node.js` `MySQL`
 
-`REST API` `Docker`
+`REST APIs` `Docker`
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
-<h3>🦷 Dental Appointment Management</h3>
+<h3>🛒 E-Commerce Platform</h3>
 
-**Dental Appointment Management System**
+**Full Stack Online Store**
 
-Modern web application designed to help dentists efficiently manage appointments, patients and availability.
-
-**Highlights**
-
-- 📅 Appointment management
-- 👤 Patient management
-- 🕐 Availability management
-- 🔄 Create, update and cancel appointments
-- 📊 Administrative dashboard
-- 🔔 Appointment notifications
-- 🔐 Authentication and access control
-- 📱 Responsive interface
-
-**Stack**
-
-`React` `Node.js` `Express.js`
-
-`MySQL` `REST API`
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>🛒 E-Commerce</h3>
-
-**Full Stack E-Commerce Platform**
-
-Complete web platform focused on products, customers, orders and administration.
+An e-commerce application focused on product, customer and order management.
 
 **Highlights**
 
@@ -371,9 +352,9 @@ Complete web platform focused on products, customers, orders and administration.
 - 🛒 Shopping cart
 - 📦 Order management
 - 👥 Customer management
-- ⚙️ Admin dashboard
+- ⚙️ Administration dashboard
 
-**Stack**
+**Technology Stack**
 
 `PHP` `MySQL` `JavaScript`
 
@@ -381,46 +362,33 @@ Complete web platform focused on products, customers, orders and administration.
 
 </td>
 </tr>
-</table>
-
-### 🎓 ACADEMIC & ENGINEERING PROJECTS
-
-<table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🏥 Medical Follow-up Application</h3>
+<h3>🏨 Hotel Management</h3>
 
-**Undergraduate Final-Year Project**
+**Hotel Management System**
 
-A medical follow-up application developed during my six-month internship at Innologic.
+A web application developed to support hotel management operations.
 
-- Medical follow-up functionalities
-- Frontend and backend integration
-- API-based communication
+**Project Focus**
 
-**Stack**
-
-`React` `Node.js` `REST APIs`
+- Hotel management
+- Web-based application
+- Business process management
 
 </td>
-
 <td width="50%" valign="top">
 
-<h3>🔐 Secure File Sharing</h3>
+<h3>🏥 Medical Follow-up</h3>
 
-**Cryptography & Application Security**
+**Medical Management Application**
 
-Secure file sharing application focused on confidentiality, integrity and digital signatures.
+A full-stack application developed during my undergraduate final-year internship at Innologic.
 
-- AES-GCM encryption
-- SHA-256 integrity verification
-- Digital signatures
-- Public Key Infrastructure
+**Technology Stack**
 
-**Stack**
-
-`Python` `Flask` `Cryptography`
+`React` `Node.js` `REST APIs`
 
 </td>
 </tr>
@@ -432,47 +400,45 @@ Secure file sharing application focused on confidentiality, integrity and digita
 
 ## `04` — ENGINEERING MINDSET
 
-</div>
+### 🧠 From Problem to Solution
 
 <br>
 
-```text
-                     ┌──────────────────────┐
-                     │       PROBLEM        │
-                     └──────────┬───────────┘
-                                │
-                                ▼
-                     ┌──────────────────────┐
-                     │       ANALYZE        │
-                     └──────────┬───────────┘
-                                │
-                                ▼
-                     ┌──────────────────────┐
-                     │      ARCHITECT       │
-                     └──────────┬───────────┘
-                                │
-                                ▼
-               ┌─────────────────────────────────┐
-               │              BUILD              │
-               │                                 │
-               │   Frontend → Backend → Database │
-               └────────────────┬────────────────┘
-                                │
-                                ▼
-                     ┌──────────────────────┐
-                     │        TEST          │
-                     └──────────┬───────────┘
-                                │
-                                ▼
-                     ┌──────────────────────┐
-                     │       DEPLOY         │
-                     └──────────┬───────────┘
-                                │
-                                ▼
-                     ┌──────────────────────┐
-                     │       IMPROVE        │
-                     └──────────────────────┘
-```
+<table align="center">
+<tr>
+<td align="center" width="100%">
+
+<img src="https://img.shields.io/badge/01-UNDERSTAND%20THE%20PROBLEM-164E63?style=for-the-badge&labelColor=0B1120"/>
+
+<br>⬇<br>
+
+<img src="https://img.shields.io/badge/02-ANALYZE%20%26%20PLAN-164E63?style=for-the-badge&labelColor=0B1120"/>
+
+<br>⬇<br>
+
+<img src="https://img.shields.io/badge/03-DESIGN%20THE%20ARCHITECTURE-164E63?style=for-the-badge&labelColor=0B1120"/>
+
+<br>⬇<br>
+
+<img src="https://img.shields.io/badge/04-DEVELOP%20THE%20SOLUTION-164E63?style=for-the-badge&labelColor=0B1120"/>
+
+<br>⬇<br>
+
+<img src="https://img.shields.io/badge/05-TEST%20%26%20VALIDATE-164E63?style=for-the-badge&labelColor=0B1120"/>
+
+<br>⬇<br>
+
+<img src="https://img.shields.io/badge/06-DEPLOY%20%26%20IMPROVE-8BC7CA?style=for-the-badge&labelColor=0B1120"/>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+**Analyze. Architect. Develop. Test. Deliver. Improve.**
+
+</div>
 
 ---
 
@@ -482,11 +448,8 @@ Secure file sharing application focused on confidentiality, integrity and digita
 
 </div>
 
-<br>
-
 <table align="center">
 <tr>
-
 <td align="center" width="20%">
 
 🎨
@@ -496,7 +459,6 @@ Secure file sharing application focused on confidentiality, integrity and digita
 User Experience & Interface Design
 
 </td>
-
 <td align="center" width="20%">
 
 🤖
@@ -506,7 +468,6 @@ User Experience & Interface Design
 Machine Learning & Deep Learning
 
 </td>
-
 <td align="center" width="20%">
 
 📊
@@ -516,7 +477,6 @@ Machine Learning & Deep Learning
 Data Analytics & Visualization
 
 </td>
-
 <td align="center" width="20%">
 
 🌐
@@ -526,7 +486,6 @@ Data Analytics & Visualization
 Full Stack & Modern Frameworks
 
 </td>
-
 <td align="center" width="20%">
 
 ☁️
@@ -536,7 +495,6 @@ Full Stack & Modern Frameworks
 Docker & CI/CD
 
 </td>
-
 </tr>
 </table>
 
@@ -544,17 +502,23 @@ Docker & CI/CD
 
 <div align="center">
 
-## `06` — GITHUB STATISTICS
+## `06` — GITHUB REPOSITORIES
 
 <br>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Yassin1920&show_icons=true&theme=transparent&hide_border=true&title_color=8BC7CA&icon_color=8BC7CA&text_color=C9D1D9&bg_color=0B1120" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yassin1920&layout=compact&theme=transparent&hide_border=true&title_color=8BC7CA&text_color=C9D1D9&bg_color=0B1120" />
+<a href="https://github.com/Yassin1920?tab=repositories">
+<img src="https://img.shields.io/github/repos/Yassin1920?style=for-the-badge&label=PUBLIC%20REPOSITORIES&color=8BC7CA&labelColor=0B1120" alt="Dynamic public repository count"/>
+</a>
 
 <br><br>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Yassin1920&theme=transparent&hide_border=true&ring=8BC7CA&fire=8BC7CA&currStreakLabel=8BC7CA&background=0B1120" />
+<sub>Explore my repositories, projects and ongoing development work.</sub>
+
+<br><br>
+
+<a href="https://github.com/Yassin1920?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-164E63?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 

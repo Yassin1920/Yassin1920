@@ -489,27 +489,6 @@ Docker & CI/CD
 
 ---
 
-<div align="center">
-
-## `06` — GITHUB REPOSITORIES
-
-<br>
-
-<a href="https://github.com/Yassin1920?tab=repositories">
-<img src="https://img.shields.io/github/repos/Yassin1920?style=for-the-badge&label=PUBLIC%20REPOSITORIES&color=8BC7CA&labelColor=0B1120" alt="Dynamic public repository count"/>
-</a>
-
-<br><br>
-
-<sub>Explore my repositories, projects and ongoing development work.</sub>
-
-<br><br>
-
-<a href="https://github.com/Yassin1920?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-164E63?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
 
 ---
 

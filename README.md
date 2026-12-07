@@ -378,11 +378,7 @@ A web application developed to support hotel management operations.
 - Business process management
 
 </td>
-<td width="50%" valign="top">
 
-
-
-</td>
 </tr>
 </table>
 

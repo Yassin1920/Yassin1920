@@ -380,15 +380,7 @@ A web application developed to support hotel management operations.
 </td>
 <td width="50%" valign="top">
 
-<h3>🏥 Medical Follow-up</h3>
 
-**Medical Management Application**
-
-A full-stack application developed during my undergraduate final-year internship at Innologic.
-
-**Technology Stack**
-
-`React` `Node.js` `REST APIs`
 
 </td>
 </tr>

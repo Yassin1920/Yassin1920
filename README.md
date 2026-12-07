@@ -20,7 +20,9 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FYassin1920&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&style=for-the-badge&color=8BC7CA&labelColor=0B1120&logo=github" alt="Public repositories"/>
+<a href="https://github.com/Yassin1920?tab=repositories">
+  <img src="https://img.shields.io/badge/TOTAL%20REPOSITORIES-38-8BC7CA?style=for-the-badge&labelColor=0B1120&logo=github" alt="Total repositories: 38"/>
+</a>
 </div>
 
 <br>

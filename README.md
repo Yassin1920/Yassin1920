@@ -492,37 +492,81 @@ Docker & CI/CD
 
 ---
 
-<div align="center">
+&#x20;\<div align="center">
 
 ## `07` — MY DEVELOPMENT LOOP
 
-<br>
+### ⚡ How I Turn Ideas Into Software
 
-```python
-def create_software(problem):
+\<br>
 
-    requirements = understand(problem)
+\<table align="center"> \<tr> \<td align="center" width="160">
 
-    architecture = design(
-        requirements,
-        scalability=True,
-        maintainability=True
-    )
+### 🔍
 
-    code = implement(architecture)
+**01 — UNDERSTAND**
 
-    solution = test(code)
+Requirements & Analysis
 
-    deploy(solution)
+\</td> \<td align="center" width="35">➜\</td> \<td align="center" width="160">
 
-    return improve(solution)
-```
+### 🏗️
 
-<br>
+**02 — DESIGN**
 
-**Understand → Design → Build → Test → Deploy → Improve**
+Architecture & Planning
 
-</div>
+\</td> \<td align="center" width="35">➜\</td> \<td align="center" width="160">
+
+### 💻
+
+**03 — DEVELOP**
+
+Code & Implementation
+
+\</td> \</tr> \<tr> \<td colspan="5" align="center">
+
+⬇️
+
+\</td> \</tr> \<tr> \<td align="center" width="160">
+
+### 🧪
+
+**06 — IMPROVE**
+
+Refine & Optimize
+
+\</td> \<td align="center" width="35">⬅\</td> \<td align="center" width="160">
+
+### 🚀
+
+**05 — DEPLOY**
+
+Deliver & Launch
+
+\</td>
+\<td align="center" width="35">⬅\</td>
+\<td align="center" width="160">
+
+### ✅
+
+**04 — TEST**
+
+Validate & Debug
+
+\</td>
+\</tr>
+\</table>
+
+\<br>
+
+**ANALYZE · DESIGN · DEVELOP · TEST · DEPLOY · IMPROVE**
+
+\<br>
+
+*Building reliable software through a continuous engineering process.*
+
+\</div>
 
 ---
 
